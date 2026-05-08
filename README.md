@@ -90,7 +90,8 @@ http://127.0.0.1:5000
 ---
 
 ## Screenshot
-![Screenshot](image.png)<img width="1892" height="1001" alt="Screenshot 2026-05-08 202524" src="https://github.com/user-attachments/assets/5e3f6f04-c45a-47d6-834e-14d0c9008feb" />
+<img width="1892" height="1001" alt="Screenshot 2026-05-08 202524" src="https://github.com/user-attachments/assets/5e3f6f04-c45a-47d6-834e-14d0c9008feb" />
+<img width="1666" height="992" alt="Screenshot 2026-05-08 203144" src="https://github.com/user-attachments/assets/6c2d5c6a-b1a4-4c43-acca-68329ec49215" />
 
 
 
